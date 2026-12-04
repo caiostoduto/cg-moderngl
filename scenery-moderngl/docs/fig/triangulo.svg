@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="106.79786mm"
+   height="106.63502mm"
+   viewBox="0 0 106.79786 106.63502"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="triangulo.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   style="background-color: #ffffff;"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="106.79786"
+       height="106.63502"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-43.990397,-76.298905)">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 95.771483,76.596153 64.948437,140.07709 h 63.577873 z"
+       id="path1"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.441471px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 95.772826,76.791921 44.342957,182.71319 H 150.42598 Z"
+       id="path1-1"
+       sodipodi:nodetypes="cccc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:10.5833px;line-height:1.25;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';letter-spacing:0.0079375px;word-spacing:0px;stroke-width:0.264583"
+       x="110.68394"
+       y="181.75313"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';stroke-width:0.264583"
+         x="110.68394"
+         y="181.75313">w</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:10.5833px;line-height:1.25;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';letter-spacing:0.0079375px;word-spacing:0px;stroke-width:0.264583"
+       x="108.77634"
+       y="137.68861"
+       id="text3-4"><tspan
+         sodipodi:role="line"
+         id="tspan3-3"
+         style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';stroke-width:0.264583"
+         x="108.77634"
+         y="137.68861">w<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan6">0</tspan></tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.465;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 95.77488,76.768096 V 182.83536"
+       id="path3-8" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:10.5833px;line-height:1.25;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';letter-spacing:0.0079375px;word-spacing:0px;stroke-width:0.264583"
+       x="98.061134"
+       y="157.08702"
+       id="text3-2-5"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';stroke-width:0.264583"
+         x="98.061134"
+         y="157.08702"
+         id="tspan4-7">h</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:10.5833px;line-height:1.25;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';letter-spacing:0.0079375px;word-spacing:0px;stroke-width:0.264583"
+       x="98.223923"
+       y="118.38521"
+       id="text3-2"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-family:'XCharter Math';-inkscape-font-specification:'XCharter Math Medium';stroke-width:0.264583"
+         x="98.223923"
+         y="118.38521"
+         id="tspan4">h<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan5">0</tspan></tspan></text>
+  </g>
+</svg>
